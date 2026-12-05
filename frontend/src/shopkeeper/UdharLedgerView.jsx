@@ -72,11 +72,11 @@ export default function UdharLedgerView({ entries: externalEntries, onUpdateEntr
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px' }}>
         <div style={{ background: '#fff7ed', border: '1px solid #fdba74', borderRadius: '12px', padding: '18px', textAlign: 'center' }}>
           <div style={{ fontSize: '13px', color: '#9a3412', fontWeight: 600 }}>TOTAL PENDING UDHAR</div>
-          <div style={{ fontSize: '28px', fontWeight: 700, color: '#c2410c', marginTop: '6px' }}>{totalPending}</div>
+          <div style={{ fontSize: '28px', fontWeight: 700, color: '#c2410c', marginTop: '6px' }}>₹{totalPending}</div>
         </div>
         <div style={{ background: '#f0fdf4', border: '1px solid #86efac', borderRadius: '12px', padding: '18px', textAlign: 'center' }}>
           <div style={{ fontSize: '13px', color: '#166534', fontWeight: 600 }}>SETTLED AMOUNT</div>
-          <div style={{ fontSize: '28px', fontWeight: 700, color: '#15803d', marginTop: '6px' }}>{totalSettled}</div>
+          <div style={{ fontSize: '28px', fontWeight: 700, color: '#15803d', marginTop: '6px' }}>₹{totalSettled}</div>
         </div>
         <div style={{ background: '#f8fafc', border: '1px solid #cbd5e1', borderRadius: '12px', padding: '18px', textAlign: 'center' }}>
           <div style={{ fontSize: '13px', color: '#475569', fontWeight: 600 }}>ACTIVE CUSTOMERS</div>
