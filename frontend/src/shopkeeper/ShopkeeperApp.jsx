@@ -107,11 +107,11 @@ export default function ShopkeeperApp({
           }}
         >
           <p style={{ margin: '0 0 6px', fontSize: '12px', fontWeight: 700, color: '#097C87' }}>
-            DUKAN CONNECT  DEMO ACCESS
+            DUKAN CONNECT  SHOPKEEPER PORTAL
           </p>
-          <h2 style={{ margin: '0 0 8px' }}>Shopkeeper Demo Login</h2>
+          <h2 style={{ margin: '0 0 8px' }}>Shopkeeper Sign In</h2>
           <p style={{ margin: '0 0 18px', fontSize: '14px', color: '#4b5563' }}>
-            Demo mode active for <strong>{shop.shopName}</strong> ({shop.ownerName}). No real OTP required.
+            Signed in as <strong>{shop.shopName}</strong> ({shop.ownerName}). No real OTP required.
           </p>
           <button
             type="button"
@@ -192,7 +192,7 @@ export default function ShopkeeperApp({
               cursor: 'pointer',
             }}
           >
-            Demo Switch
+            Switch Account
           </button>
         </nav>
       </header>
