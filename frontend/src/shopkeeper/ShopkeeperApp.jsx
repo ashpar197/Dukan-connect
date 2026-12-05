@@ -1,3 +1,4 @@
+import UdharLedgerView from './UdharLedgerView';
 import React, { useState } from 'react';
 import { INITIAL_SHOP, INITIAL_PRODUCTS } from './shopkeeperData';
 import ShopkeeperDashboard from './ShopkeeperDashboard';
@@ -160,7 +161,8 @@ export default function ShopkeeperApp({
             { id: 'dashboard', label: 'Dashboard' },
             { id: 'update', label: 'Update Stock' },
             { id: 'view', label: 'View Stock' },
-            { id: 'profile', label: 'Shop Profile' },
+            { id: 'udhar', label: 'Udhar Ledger' },
+    { id: 'profile', label: 'Shop Profile' },
           ].map((tab) => (
             <button
               key={tab.id}
@@ -219,6 +221,7 @@ export default function ShopkeeperApp({
             onBack={() => setActiveTab('dashboard')}
           />
         )}
+        {activeTab === 'udhar' && <UdharLedgerView />}
         {activeTab === 'profile' && (
           <ShopProfileView
             shop={shop}
